@@ -3,7 +3,7 @@
   <h1>GhostReply AI</h1>
   <p><b>One-click, AI-generated replies and quote-posts for X / Twitter.</b><br/>A Manifest V3 Chrome extension that drafts tone-tailored comments with GPT-4 via a small PHP proxy that keeps your API key off the client.</p>
   <p>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white">
     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black">
     <img alt="PHP" src="https://img.shields.io/badge/PHP-proxy-777BB4?logo=php&logoColor=white">
@@ -64,8 +64,8 @@ own risk.
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
